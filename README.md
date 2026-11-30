@@ -11,3 +11,9 @@
 </p>
 
 <br clear="both" />
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/kikialqadrie/"><img src="./assets/connect-linkedin.svg" height="36" alt="LinkedIn — kikialqadrie" /></a>
+  <a href="https://discord.com/users/867236993683816458"><img src="./assets/connect-discord.svg" height="36" alt="Discord — luciansk" /></a>
+  <a href="mailto:rizqialqadrie@gmail.com"><img src="./assets/connect-gmail.svg" height="36" alt="Email — rizqialqadrie@gmail.com" /></a>
+</p>
