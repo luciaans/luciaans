@@ -13,7 +13,7 @@
 <br clear="both" />
 
 <p align="center">
-  <a href="https://lucians.my.id/"><img src="./assets/connect-web.svg" height="42" alt="Website" /></a>&nbsp;
+  <a href="https://lucians.my.id/"><img src="./assets/connect-web.gif" height="42" alt="Website" /></a>&nbsp;
   <a href="https://www.linkedin.com/in/kikialqadrie/"><img src="./assets/connect-linkedin.svg" height="42" alt="LinkedIn" /></a>&nbsp;
   <a href="https://discord.com/users/867236993683816458"><img src="./assets/connect-discord.svg" height="42" alt="Discord" /></a>&nbsp;
   <a href="mailto:rizqialqadrie@gmail.com"><img src="./assets/connect-gmail.svg" height="42" alt="Gmail" /></a>&nbsp;
