@@ -1,7 +1,7 @@
-﻿<svg xmlns="http://www.w3.org/2000/svg" width="410" height="281" viewBox="0 0 410 281" role="img" aria-label="Gatto ASCII Art Terminal">
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="410" height="278" viewBox="0 0 410 278" role="img" aria-label="Gatto ASCII Art Terminal">
   <defs>
     <clipPath id="winClip">
-      <rect x="0.5" y="0.5" width="409" height="280" rx="3" />
+      <rect x="0.5" y="0.5" width="409" height="277" rx="3" />
     </clipPath>
     <linearGradient id="catGrad" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#38bdf8">
@@ -25,17 +25,17 @@
 
   <!-- Tiling WM Window -->
   <g clip-path="url(#winClip)">
-    <rect x="0" y="0" width="410" height="281" fill="#060709" />
+    <rect x="0" y="0" width="410" height="278" fill="#060709" />
     <!-- Top tmux bar -->
     <rect x="0" y="0" width="410" height="34" fill="#111318" />
     <rect x="0" y="0" width="136" height="34" fill="#191d26" />
     <rect x="0" y="0" width="136" height="2" fill="#a78bfa" />
     <line x1="136" y1="0" x2="136" y2="34" stroke="#2a2f3a" stroke-width="1" />
     <!-- Bottom tmux status bar -->
-    <rect x="0" y="245" width="410" height="36" fill="#111318" />
-    <rect x="352" y="253" width="44" height="20" rx="2" fill="#1e1930" stroke="#7c5cbf" stroke-width="0.8" />
+    <rect x="0" y="242" width="410" height="36" fill="#111318" />
+    <rect x="352" y="250" width="44" height="20" rx="2" fill="#1e1930" stroke="#7c5cbf" stroke-width="0.8" />
   </g>
-  <rect x="0.5" y="0.5" width="409" height="280" rx="3" fill="none" stroke="#2a2f3a" stroke-width="1" />
+  <rect x="0.5" y="0.5" width="409" height="277" rx="3" fill="none" stroke="#2a2f3a" stroke-width="1" />
 
   <!-- Header Bar -->
   <line x1="0" y1="34" x2="410" y2="34" stroke="#2a2f3a" stroke-width="1" />
@@ -81,10 +81,10 @@
   </g>
 
   <!-- Footer Bar -->
-  <line x1="0" y1="245" x2="410" y2="245" stroke="#2a2f3a" stroke-width="1" />
-  <text x="14" y="267" fill="#7d8590" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'JetBrains Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11">luciaans@cat:~$ status --purr</text>
-  <rect x="214" y="256" width="7" height="13" fill="#a78bfa">
+  <line x1="0" y1="242" x2="410" y2="242" stroke="#2a2f3a" stroke-width="1" />
+  <text x="14" y="264" fill="#7d8590" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'JetBrains Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11">luciaans@cat:~$ status --purr</text>
+  <rect x="214" y="253" width="7" height="13" fill="#a78bfa">
     <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite" />
   </rect>
-  <text x="374" y="266.5" text-anchor="middle" fill="#a78bfa" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'JetBrains Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600">PURR</text>
+  <text x="374" y="263.5" text-anchor="middle" fill="#a78bfa" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'JetBrains Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600">PURR</text>
 </svg>
