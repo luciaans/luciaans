@@ -4,12 +4,15 @@
       <stop offset="0%" stop-color="#0d1117" />
       <stop offset="100%" stop-color="#161b22" />
     </linearGradient>
-    <linearGradient id="catGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#58a6ff">
-        <animate attributeName="stop-color" values="#58a6ff;#bc8cff;#f778ba;#79c0ff;#58a6ff" dur="8s" repeatCount="indefinite" />
+    <linearGradient id="catGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8">
+        <animate attributeName="stop-color" values="#38bdf8;#58a6ff;#a78bfa;#f472b6;#fb7185;#fbbf24;#34d399;#2dd4bf;#38bdf8" dur="4.5s" repeatCount="indefinite" />
       </stop>
-      <stop offset="100%" stop-color="#bc8cff">
-        <animate attributeName="stop-color" values="#bc8cff;#f778ba;#79c0ff;#58a6ff;#bc8cff" dur="8s" repeatCount="indefinite" />
+      <stop offset="50%" stop-color="#a78bfa">
+        <animate attributeName="stop-color" values="#a78bfa;#f472b6;#fb7185;#fbbf24;#34d399;#2dd4bf;#38bdf8;#58a6ff;#a78bfa" dur="4.5s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#fb7185">
+        <animate attributeName="stop-color" values="#fb7185;#fbbf24;#34d399;#2dd4bf;#38bdf8;#58a6ff;#a78bfa;#f472b6;#fb7185" dur="4.5s" repeatCount="indefinite" />
       </stop>
     </linearGradient>
     <filter id="subtleGlow" x="-10%" y="-10%" width="120%" height="120%">
@@ -32,10 +35,11 @@
   <text x="205" y="22" text-anchor="middle" fill="#7d8590" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'JetBrains Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11">luciaans@cat: ~$ cat gatto.txt</text>
 
   <!-- Scanline Animation -->
-  <line x1="1" y1="37" x2="409" y2="37" stroke="#58a6ff" stroke-width="1.2" opacity="0.3">
-    <animate attributeName="y1" values="37;245;37" dur="4s" repeatCount="indefinite" />
-    <animate attributeName="y2" values="37;245;37" dur="4s" repeatCount="indefinite" />
-    <animate attributeName="opacity" values="0.1;0.35;0.1" dur="4s" repeatCount="indefinite" />
+  <line x1="1" y1="37" x2="409" y2="37" stroke="#38bdf8" stroke-width="1.2" opacity="0.35">
+    <animate attributeName="y1" values="37;245;37" dur="2.8s" repeatCount="indefinite" />
+    <animate attributeName="y2" values="37;245;37" dur="2.8s" repeatCount="indefinite" />
+    <animate attributeName="stroke" values="#38bdf8;#a78bfa;#f472b6;#fbbf24;#34d399;#38bdf8" dur="4.5s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0.12;0.4;0.12" dur="2.8s" repeatCount="indefinite" />
   </line>
 
   <!-- ASCII Art Body -->
