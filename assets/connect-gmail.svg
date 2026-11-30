@@ -1,15 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="234" height="36" viewBox="0 0 234 36" role="img" aria-label="Email: rizqialqadrie@gmail.com">
+<svg xmlns="http://www.w3.org/2000/svg" width="42" height="42" viewBox="0 0 42 42" role="img" aria-label="Gmail">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0d1117" />
       <stop offset="100%" stop-color="#161b22" />
     </linearGradient>
   </defs>
-  <rect x="0.5" y="0.5" width="233" height="35" rx="7" fill="url(#bg)" stroke="#30363d" stroke-width="1" />
-  <g transform="translate(12, 11.5)" fill="none" stroke="#fb7185" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-    <rect x="0.75" y="0.75" width="16.5" height="11.5" rx="2" />
-    <path d="M1.5 2l7.5 5.5L16.5 2" />
+  <rect x="0.5" y="0.5" width="41" height="41" rx="8" fill="url(#bg)" stroke="#30363d" stroke-width="1" />
+  <g transform="translate(10.5, 13.5)" fill="none" stroke="#fb7185" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="0.75" y="0.75" width="19.5" height="13.5" rx="2.2" />
+    <path d="M1.8 2.2l8.7 6.5 8.7-6.5" />
   </g>
-  <line x1="39" y1="8" x2="39" y2="28" stroke="#30363d" stroke-width="1" />
-  <text x="49" y="22" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'JetBrains Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#e6edf3">rizqialqadrie@gmail.com</text>
 </svg>
