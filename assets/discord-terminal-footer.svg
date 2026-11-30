@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="410" height="36" viewBox="0 0 410 36">
   <path d="M 0.5,0 L 0.5,28 Q 0.5,35.5 8,35.5 L 402,35.5 Q 409.5,35.5 409.5,28 L 409.5,0" fill="#0d1117" stroke="#30363d" stroke-width="1" />
   <line x1="0" y1="0.5" x2="410" y2="0.5" stroke="#30363d" stroke-width="1" />
-  <text x="16" y="22" fill="#7d8590" font-family="monospace" font-size="11">luciaans@discord:~$ status --live</text>
-  <rect x="222" y="11" width="7" height="13" fill="#23a55a">
+  <text x="16" y="22" fill="#7d8590" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'JetBrains Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11">luciaans@discord:~$ status --live</text>
+  <rect x="242" y="11" width="7" height="13" fill="#23a55a">
     <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite" />
   </rect>
 </svg>
