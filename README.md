@@ -1,8 +1,7 @@
 <div align="center">
 <table>
 <tr>
-<td valign="top" align="center"><img src="./assets/luciaans-coding-terminal.gif" width="370" alt="Animated cat coding inside a terminal" /></td>
-<td valign="top" align="center"><img src="./assets/luciaans-focus-status.gif" width="370" height="370" alt="Animated focus cat terminal" /></td>
+<td colspan="2" valign="top" align="center"><img src="./assets/luciaans-intro.svg" width="766" alt="Hi, I'm Lucians K. (aka Kiki), a programmer from Pontianak, Indonesia" /></td>
 </tr>
 <tr>
 <td valign="top" align="center" width="370">
