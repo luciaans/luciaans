@@ -1,7 +1,7 @@
 <p align="center">
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/luciaans-intro-mobile.svg" />
-  <img src="./assets/luciaans-intro.svg" width="100%" alt="Lucians K. (aka Kiki) — Informatics Engineering graduate. Mostly working with code, data, and side projects." />
+  <img src="./assets/luciaans-intro.svg" width="100%" alt="Lucians K. (aka Kiki) — An Informatics Engineering graduate. Into software engineering, data analysis, and side projects." />
 </picture>
 </p>
 
