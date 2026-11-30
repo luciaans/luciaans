@@ -6,7 +6,7 @@
 </p>
 
 <p>
-<a href="./assets/kiki-ascii-card.svg"><img align="right" width="47%" src="./assets/kiki-ascii-card.svg" alt="Gatto ASCII Art Terminal" /></a><img src="./assets/discord-terminal-header.svg" width="47%" align="top" alt="Discord terminal header" /><br /><img src="./assets/discord-terminal-side-left.svg" width="0.25%" align="top" alt="" /><a href="https://discord.com/users/867236993683816458"><img src="https://lanyard.cnrad.dev/api/867236993683816458?theme=dark&bg=060709&borderRadius=0px&hideDiscrim=true&hideTimestamp=false&hideBadges=false&hideProfile=false" width="46.5%" align="top" alt="Luciaans Discord activity" /></a><img src="./assets/discord-terminal-side-right.svg" width="0.25%" align="top" alt="" /><br /><img src="./assets/discord-terminal-footer.svg" width="47%" align="top" alt="Discord terminal footer" />
+<a href="./assets/kiki-ascii-card.svg"><img align="right" width="48.4%" src="./assets/kiki-ascii-card.svg" alt="Gatto ASCII Art Terminal" /></a><img src="./assets/discord-terminal-header.svg" width="48.4%" align="top" alt="Discord terminal header" /><br /><img src="./assets/discord-terminal-side-left.svg" width="0.25%" align="top" alt="" /><a href="https://discord.com/users/867236993683816458"><img src="https://lanyard.cnrad.dev/api/867236993683816458?theme=dark&bg=060709&borderRadius=0px&hideDiscrim=true&hideTimestamp=false&hideBadges=false&hideProfile=false" width="47.9%" align="top" alt="Luciaans Discord activity" /></a><img src="./assets/discord-terminal-side-right.svg" width="0.25%" align="top" alt="" /><br /><img src="./assets/discord-terminal-footer.svg" width="48.4%" align="top" alt="Discord terminal footer" />
 </p>
 
 <br clear="both" />
