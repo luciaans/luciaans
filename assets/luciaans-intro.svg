@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="826" height="404" viewBox="0 0 826 404" role="img" aria-label="Lucians K. (aka Kiki): Informatics Engineering graduate and aspiring Software Engineer and Data Analyst">
+<svg xmlns="http://www.w3.org/2000/svg" width="826" height="322" viewBox="0 0 826 322" role="img" aria-label="Lucians K. (aka Kiki): Informatics Engineering graduate. Mostly working with code, data, and side projects.">
   <defs>
     <linearGradient id="termBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0d1117" />
@@ -7,7 +7,7 @@
   </defs>
 
   <!-- Window -->
-  <rect x="0.5" y="0.5" width="825" height="403" rx="8" fill="url(#termBg)" stroke="#30363d" stroke-width="1" />
+  <rect x="0.5" y="0.5" width="825" height="321" rx="8" fill="url(#termBg)" stroke="#30363d" stroke-width="1" />
 
   <!-- Header -->
   <line x1="0" y1="36" x2="826" y2="36" stroke="#30363d" stroke-width="1" />
@@ -21,27 +21,23 @@
     <text x="28" y="68"><tspan fill="#3fb950">luciaans@github</tspan><tspan fill="#7d8590">:~$ </tspan><tspan fill="#e6edf3">whoami</tspan></text>
     <text x="28" y="92"><tspan fill="#58a6ff" font-weight="bold">Lucians K.</tspan><tspan fill="#7d8590"> (aka Kiki)</tspan></text>
 
-    <text x="28" y="128"><tspan fill="#3fb950">luciaans@github</tspan><tspan fill="#7d8590">:~$ </tspan><tspan fill="#e6edf3">cat about.txt</tspan></text>
+    <text x="28" y="130"><tspan fill="#3fb950">luciaans@github</tspan><tspan fill="#7d8590">:~$ </tspan><tspan fill="#e6edf3">cat about.txt</tspan></text>
     <g fill="#c9d1d9">
-      <text x="28" y="152">Informatics Engineering graduate and aspiring Software Engineer and</text>
-      <text x="28" y="174">Data Analyst. I love turning ideas into working products, finding</text>
-      <text x="28" y="196">stories hidden in data, and picking up a new language or tool whenever</text>
-      <text x="28" y="218">curiosity calls.</text>
+      <text x="28" y="154">Informatics Engineering graduate.</text>
+      <text x="28" y="176">Mostly working with code, data, and side projects.</text>
     </g>
 
-    <text x="28" y="254"><tspan fill="#3fb950">luciaans@github</tspan><tspan fill="#7d8590">:~$ </tspan><tspan fill="#e6edf3">cat life.txt</tspan></text>
+    <text x="28" y="214"><tspan fill="#3fb950">luciaans@github</tspan><tspan fill="#7d8590">:~$ </tspan><tspan fill="#e6edf3">cat life.txt</tspan></text>
     <g fill="#c9d1d9">
-      <text x="28" y="278">My workday usually begins with code and a good playlist. When a problem</text>
-      <text x="28" y="300">resists a solution, I step away for a short game or a moment with my cat,</text>
-      <text x="28" y="322">and more often than not the answer is waiting when I come back. Balance</text>
-      <text x="28" y="344">keeps my work sharp, and curiosity keeps it interesting.</text>
+      <text x="28" y="238">A bit of coding, a lot of music, some work,</text>
+      <text x="28" y="260">occasional gaming, and cats. lots of cats.</text>
     </g>
   </g>
 
   <!-- Footer -->
-  <line x1="0" y1="368" x2="826" y2="368" stroke="#30363d" stroke-width="1" />
-  <text x="16" y="390" fill="#7d8590" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'JetBrains Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11">luciaans@github:~$ say hi --anytime</text>
-  <rect x="256" y="379" width="7" height="13" fill="#58a6ff">
+  <line x1="0" y1="286" x2="826" y2="286" stroke="#30363d" stroke-width="1" />
+  <text x="16" y="308" fill="#7d8590" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'JetBrains Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11">luciaans@github:~$ say hi --anytime</text>
+  <rect x="256" y="297" width="7" height="13" fill="#58a6ff">
     <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite" />
   </rect>
 </svg>
