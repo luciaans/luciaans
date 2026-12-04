@@ -96,13 +96,9 @@
     <rect x="0" y="0" width="600" height="46" fill="#111318" />
     <rect x="0" y="0" width="174" height="46" fill="#191d26" />
     <rect x="0" y="0" width="174" height="2" fill="#ff5f56" />
-    <rect x="174" y="0" width="142" height="46" fill="#13161d" />
-    <line x1="174" y1="0" x2="174" y2="46" stroke="#2a2f3a" />
-    <line x1="316" y1="0" x2="316" y2="46" stroke="#2a2f3a" />
     <line x1="0" y1="45.5" x2="600" y2="45.5" stroke="#2a2f3a" />
     <g font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'JetBrains Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12">
       <text x="14" y="28"><tspan fill="#ff5f56" font-weight="600">[3]</tspan><tspan fill="#e6edf3"> typewriter.rs</tspan></text>
-      <text x="188" y="28"><tspan fill="#c9d1d9">cat.rs</tspan></text>
       <text x="586" y="28" text-anchor="end" fill="#7d8590">luciaans@arch · rustc</text>
     </g>
     <rect x="0" y="718" width="600" height="42" fill="#111318" />
