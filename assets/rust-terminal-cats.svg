@@ -127,7 +127,7 @@
     <line x1="350" y1="0" x2="350" y2="52" stroke="#2a2f3a" />
     <line x1="0" y1="51.5" x2="1312" y2="51.5" stroke="#2a2f3a" />
     <g font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'JetBrains Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12">
-      <text x="21.5" y="32.2" font-size="17"><tspan fill="#ff5f56" font-weight="600">[3]</tspan><tspan fill="#e6edf3"> typewriter.rs</tspan></text>
+      <text x="21.5" y="32.2" font-size="17"><tspan fill="#e6edf3">typewriter.rs</tspan></text>
       <text x="237.5" y="32.2" font-size="17"><tspan fill="#c9d1d9">cat.rs</tspan></text>
       <text x="1290.5" y="32.2" font-size="17" text-anchor="end" fill="#7d8590">luciaans@arch · rustc</text>
     </g>
