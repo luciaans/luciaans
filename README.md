@@ -13,7 +13,7 @@
 <picture><source media="(min-width: 601px)" srcset="./assets/blank-1px.svg" /><img src="./assets/discord-terminal-footer-mobile.svg" align="top" alt="Discord terminal footer" /></picture><a href="./assets/kiki-ascii-card.svg"><picture><source media="(min-width: 601px)" srcset="./assets/blank-1px.svg" /><img src="./assets/kiki-ascii-card-mobile.svg" align="top" alt="Gatto ASCII Art Terminal" /></picture></a>
   <p><picture>
   <source media="(max-width: 600px)" srcset="./assets/rust-terminal-cats-mobile.svg" />
-  <img src="./assets/rust-terminal-cats.svg?v=bars-51-54" width="100%" alt="Rust terminal with looping cat error code" />
+  <img src="./assets/rust-terminal-cats.svg?v=bars-match" width="100%" alt="Rust terminal with looping cat error code" />
 </picture></p>
   <a href="https://lucians.my.id/"><img src="./assets/connect-web.gif" height="42" alt="Website" /></a>&nbsp;
   <a href="https://www.linkedin.com/in/kikialqadrie/"><img src="./assets/connect-linkedin.svg" height="42" alt="LinkedIn" /></a>&nbsp;
