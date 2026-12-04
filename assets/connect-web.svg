@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="42" height="42" viewBox="0 0 42 42" role="img" aria-label="Cat logo linking to website">
+  <defs>
+    <clipPath id="tileClip">
+      <rect x="0.5" y="0.5" width="41" height="41" rx="3" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#tileClip)">
+    <rect width="42" height="42" fill="#0b0d12" />
+    <rect width="42" height="2.5" fill="#79c0ff" />
+    <g fill="none" stroke="#f0f3f6" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M8.1 18.6 7.3 11.2c-.2-1.5 1-2.1 2.2-1.3l6.2 4.1c3.4-1 7.5-1.2 10.9-.2l6.1-4.1c1.2-.8 2.3-.2 2.2 1.3l-.5 7.5c2.1 2.1 3.1 4.8 2.5 7.3-.9 3.8-4.8 5.9-11.1 6.2h-8.2c-5.8-.3-9.6-2.3-10.7-5.9-.8-2.7.1-5.4 2.2-7.5Z" />
+      <path d="M11.1 21c2.5-2 5.7-2.1 8.2-.1-2.3 2.1-5.5 2.2-8.2.1Zm11.6-.2c2.5-2 5.6-2.1 8.1-.1-2.3 2.1-5.5 2.2-8.1.1Z" />
+      <path d="M20.2 24.2h2l-1 1.3-1-1.3Zm1 1.4c-.1 1.4-1.1 2.2-2.4 2.8m2.4-2.8c.2 1.4 1.2 2.2 2.5 2.8M8.8 30.1c-2.3 2.7-3.4 6-3.4 10.1m27.7-10.1c2.3 2.7 3.4 6 3.4 10.1" />
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="41" height="41" rx="3" fill="none" stroke="#2a2f3a" />
+</svg>
