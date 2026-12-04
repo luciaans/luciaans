@@ -7,7 +7,7 @@
   <g clip-path="url(#tileClip)">
     <rect width="42" height="42" fill="#0b0d12" />
     <rect width="42" height="2.5" fill="#79c0ff" />
-    <g transform="translate(8 8) scale(0.62)">
+    <g transform="translate(10.5 10.5) scale(0.5)">
     <g fill="none" stroke="#f0f3f6" stroke-width="2.1" stroke-linecap="round">
       <path d="M7 23.5 1.8 22.4M6.5 27.2 2.2 29.1M35 23.5l5.2-1.1m-4.7 4.8 4.2 1.9" />
     </g>
